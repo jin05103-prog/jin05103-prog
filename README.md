@@ -9,7 +9,6 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" width="18" height="18" alt="" align="absmiddle">&nbsp;C#
 
 <samp>Data&nbsp;&amp;&nbsp;ML&nbsp;&nbsp;&nbsp;</samp><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" width="18" height="18" alt="" align="absmiddle">&nbsp;pandas &ensp;
-<img src="https://github.com/catboost.png?size=40" width="18" height="18" alt="" align="absmiddle">&nbsp;CatBoost &ensp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytorch/pytorch-original.svg" width="18" height="18" alt="" align="absmiddle">&nbsp;PyTorch
 
 <samp>Backend&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/fastapi/fastapi-original.svg" width="18" height="18" alt="" align="absmiddle">&nbsp;FastAPI &ensp;
